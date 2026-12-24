@@ -1,0 +1,67 @@
+{
+  "schema": "replicas",
+  "columns_desc": "",
+  "meta_sample": {
+    "pc": 807,
+    "shard": 0,
+    "target": 128
+  },
+  "shard_count": 4,
+  "total_records": 512,
+  "has_failed_field": false,
+  "failed_total": 0,
+  "seed_total": 512,
+  "unique_seeds": 512,
+  "shards": [
+    {
+      "file": "results_0.json.gz",
+      "schema": "replicas",
+      "records": 128
+    },
+    {
+      "file": "results_1.json.gz",
+      "schema": "replicas",
+      "records": 128
+    },
+    {
+      "file": "results_2.json.gz",
+      "schema": "replicas",
+      "records": 128
+    },
+    {
+      "file": "results_3.json.gz",
+      "schema": "replicas",
+      "records": 128
+    }
+  ],
+  "numeric_stats": {
+    "focus": {
+      "count": 512,
+      "min": 0.1,
+      "max": 0.95,
+      "mean": 0.5196875000000001,
+      "std": 0.2913168847556737
+    },
+    "plus": {
+      "count": 512,
+      "min": 0.0,
+      "max": 0.75,
+      "mean": 0.375,
+      "std": 0.2795084971874737
+    },
+    "seed": {
+      "count": 512,
+      "min": 807000000000.0,
+      "max": 807003000127.0,
+      "mean": 807001500063.5,
+      "std": 1117840.3498174504
+    },
+    "turnover": {
+      "count": 512,
+      "min": 0.005,
+      "max": 0.045,
+      "mean": 0.02390625000000012,
+      "std": 0.014374150790133277
+    }
+  }
+}
